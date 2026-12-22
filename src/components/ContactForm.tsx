@@ -241,7 +241,7 @@ const ContactForm = () => {
                     ? 'text-lg mb-4'
                     : 'text-sm sm:text-base mb-2'
               }`}>
-                (11) 99999-9999
+                (61) 99107-6550
               </p>
               <p className={`text-construction-600 ultra-wide-spacing ${
                 isMobile 
@@ -253,7 +253,7 @@ const ContactForm = () => {
                 Atendimento rápido para orçamentos e dúvidas
               </p>
               <a 
-                href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento" 
+                href="https://wa.me/5561991076550?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className={`button-accent inline-flex items-center justify-center ${
